@@ -7,7 +7,7 @@
  *            (berakhiran /exec), didapat dari Deploy > New deployment.
  */
 window.RB_CONFIG = Object.freeze({
-  API_URL: 'https://script.google.com/macros/s/GANTI_DENGAN_ID_DEPLOYMENT_ANDA/exec',
+  API_URL: 'https://script.google.com/macros/s/AKfycbwMebsTvdhoDHx-SFZmEPeBcx_UrgsIMp99FQWlc2C2dLS8noEvly1XtVI0KNRIbXVm3w/exec',
 
   // Gambar QRIS bawaan (bisa diganti dari Panel Admin > Pengaturan > Pembayaran)
   QRIS_IMAGE: 'assets/img/qris.png',
